@@ -1,0 +1,203 @@
+/* === Global Styles === */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #f8f9fa; /* Very light grey background */
+  color: #333; /* Darker text for readability */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.App {
+  padding: 30px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* === Main Page Header === */
+.main-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.main-header h1 {
+  font-size: 2.5rem;
+  color: #2c3e50; /* Dark slate blue for the main title */
+  font-weight: 600;
+  margin: 0;
+}
+
+/* === Form Container (For "Add College") === */
+.form-container {
+  background: #ffffff;
+  max-width: 500px;
+  margin: 0 auto 50px auto;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 25px;
+  color: #34495e;
+  font-size: 1.7rem;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+}
+
+.form-container button {
+  padding: 12px;
+  background-color: #3498db; /* Solid blue button */
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.form-container button:hover {
+  background-color: #2980b9; /* Darker blue on hover */
+}
+
+/* === Records Section (For "College Records") === */
+.records-container {
+  width: 100%;
+}
+
+.records-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* === Card Grid Layout === */
+.records-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.record-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e9ecef;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.record-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.record-card h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #3498db; /* Blue for the college name */
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.card-details p {
+  margin: 8px 0;
+  color: #6c757d; /* Grey for details text */
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.card-details strong {
+  color: #495057; /* Darker grey for labels */
+  margin-right: 5px;
+}
+
+/* Action Buttons for Cards */
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  border-top: 1px solid #f1f3f5;
+  padding-top: 15px;
+}
+
+.card-btn {
+  flex: 1; /* Make buttons take equal width */
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: center;
+  transition: opacity 0.3s ease;
+}
+
+.card-btn:hover {
+  opacity: 0.85;
+}
+
+.edit-btn {
+  background-color: #f1c40f; /* Yellow */
+}
+
+.delete-btn {
+  background-color: #e74c3c; /* Red */
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+  .records-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+  .main-header h1 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .App {
+    padding: 20px 15px;
+  }
+  .records-grid {
+    grid-template-columns: 1fr; /* Stack cards on mobile */
+  }
+  .main-header h1 {
+    font-size: 1.8rem;
+  }
+  .form-container, .record-card {
+    padding: 20px;
+  }
+}
+
